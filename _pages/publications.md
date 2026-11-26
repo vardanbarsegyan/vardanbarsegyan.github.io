@@ -70,7 +70,7 @@ author_profile: true
 <details class="publication-category" markdown="1">
 <summary><h2 id="data-and-methods-papers">Data and Methods Papers</h2></summary>
 
-1. NSN wave 4 panel attrition analysis [in progress]
+1. Barsegyan, V., & Tamimy, Z. (2026). Effect van populatieverandering, weging en selectieve uitval op trends in de data van de Nieuwe Statushouders in Nederland (NSN) survey (1-4 waves). Wetenschappelijk Onderzoek en Datacentrum.
 
 1. LOCOV wave 1 and wave 2 panel attrition analysis [in progress]
 
