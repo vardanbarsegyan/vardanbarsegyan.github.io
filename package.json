@@ -22,7 +22,7 @@
     "node": ">=24"
   },
   "dependencies": {
-    "jquery": "^4.0.0"
+    "jquery": "^4.1.0"
   },
   "devDependencies": {
     "onchange": "^7.1.0",
